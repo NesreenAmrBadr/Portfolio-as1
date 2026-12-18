@@ -1,0 +1,155 @@
+body {
+    background-color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 820px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.header {
+    background-color: rgb(202, 126, 168);
+    border-radius: 14px;
+    padding: 32px;
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.header h1,
+.header p {
+    margin: 0 0 12px 0;
+    background-color: rgb(202, 126, 168);
+}
+
+.Navbar a {
+    background-color: rgba(240, 233, 233, 0.862);
+    border-radius: 10px;
+    padding: 10px;
+    margin-right: 10px;
+    display: inline-block;
+    text-decoration: none;
+}
+.about{
+    background-color:rgba(240, 233, 233, 0.862);
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 22px;
+    
+}
+.about h2{
+    margin: 0 0 18px 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgb(202, 126, 168);
+  
+}
+.skills{
+    background-color:rgba(240, 233, 233, 0.862);
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 22px;
+}
+.skills h2{
+     margin: 0 0 18px 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgb(202, 126, 168);
+}
+.sections {
+    background-color:rgba(240, 233, 233, 0.862);
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 22px;
+}
+
+.sections h2 {
+    margin: 0 0 18px 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgb(202, 126, 168);
+}
+
+.mypic {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    border: 2px solid rgb(202, 126, 168);
+    float: left;
+    margin-right: 22px;
+    margin-bottom: 10px;
+}
+
+.button {
+    background-color: rgb(202, 126, 168);
+    border-radius: 6px;
+    padding: 9px 16px;
+    margin-top: 6px;
+    display: inline-block;
+    text-decoration: none;
+    
+}
+
+.skill-list {
+    width: 150px;
+    background-color: rgb(202, 126, 168);
+    border: 1px solid rgba(240, 233, 233, 0.862);
+    border-radius: 10px;
+    padding: 14px;
+    margin-right: 8px;
+    margin-bottom: 12px;
+    display: inline-block;
+    
+}
+
+.skill-list h3,
+.skill-list p {
+    margin: 0 0 1px 0;
+}
+
+.experience-list {
+    background-color: rgb(225, 215, 215);
+    border: 1px solid rgba(240, 233, 233, 0.862);
+    border-left: 4px solid rgb(202, 126, 168);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.experience-list h3,
+.experience-list p {
+    margin: 0 0 6px 0;
+}
+
+.contact {
+    background-color: rgba(240, 233, 233, 0.862);
+    border-radius: 14px;
+    padding: 26px;
+    margin-bottom: 22px;
+}
+
+.contact h2 {
+    margin: 0 0 14px 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgb(202, 126, 168);
+   
+}
+
+.links a {
+      background-color: rgb(202, 126, 168);
+      border-radius: 6px;
+      padding: 8px 14px;
+      margin-right: 10px;
+      margin-bottom: 8px;
+      display: inline-block;
+      text-decoration: none;
+    }
+
+.footer {
+    background-color:rgb(202, 111, 161);
+    padding: 16px;
+    margin-top: 10px;
+}
+
+.footer p {
+    margin: 0;
+}
